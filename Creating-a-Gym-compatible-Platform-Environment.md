@@ -5,7 +5,7 @@ The package contains two implemented servers: TCP Environment server and UDP Env
 One can easily create another type of environment server by implementing an **AbstractServer** interface. The server interface is given in next section of wiki API.
 
 One of the example for Simulink [sample cart pole system](https://www.mathworks.com/help/reinforcement-learning/ug/train-ddpg-agent-to-swing-up-and-balance-cart-pole-system.html) is given below:
-`
+```python
 """
 Sample pole environment that is supposed to be integrated with Simulink pendulum system from RL toolbox:
 https://www.mathworks.com/help/reinforcement-learning/ug/train-ddpg-agent-to-swing-up-and-balance-pendulum.html
@@ -114,4 +114,4 @@ if __name__ == "__main__":
         model.learn(total_timesteps=500_000, callback = checkpoint_callback, tb_log_name=f"PPO")
     finally:
         env_server.close_server()
-`
+```
